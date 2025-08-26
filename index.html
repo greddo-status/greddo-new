@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREDDO Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">G</div>
+      <nav>
+        <button class="tab-btn active" data-tab="status" title="Status"><i class="fas fa-signal"></i><span>Status</span></button>
+        <button class="tab-btn" data-tab="projects" title="Projects"><i class="fas fa-project-diagram"></i><span>Projects</span></button>
+        <button class="tab-btn" data-tab="maintenance" title="Maintenance"><i class="fas fa-tools"></i><span>Maintenance</span></button>
+        <button class="tab-btn" data-tab="shifts" title="Shifts"><i class="fas fa-clock"></i><span>Shifts</span></button>
+        <button class="tab-btn" data-tab="team" title="Team"><i class="fas fa-users"></i><span>Team</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="dark-mode-toggle" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Status -->
+      <section id="status" class="tab-content active">
+        <h2>Status</h2>
+        <div class="status-grid">
+          <div class="card">
+            <h3>GREDDO | Germany</h3>
+            <div class="status online" data-status="GREDDO | Germany"><span></span> ONLINE</div>
+          </div>
+          <div class="card">
+            <h3>GREDDO | England</h3>
+            <div class="status offline" data-status="GREDDO | England"><span></span> OFFLINE</div>
+          </div>
+          <div class="card">
+            <h3>GREDDO | Service Center</h3>
+            <div class="status offline" data-status="GREDDO | Service Center"><span></span> OFFLINE</div>
+          </div>
+          <div class="card">
+            <h3>GREDDO Support <span class="tag">BOT</span></h3>
+            <div class="status issue"><span></span> ISSUE</div>
+          </div>
+          <div class="card">
+            <h3>GREDDO Administration <span class="tag">BOT</span></h3>
+            <div class="status issue"><span></span> ISSUE</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="tab-content">
+        <h2>Projects</h2>
+        <div class="project-card">
+          <h3>GREDDO | Germany <span class="tag">Released</span></h3>
+          <div class="progress-bar"><div style="width:100%"></div></div>
+          <p>100%</p>
+        </div>
+        <div class="project-card">
+          <h3>GREDDO | England <span class="tag">In Progress</span></h3>
+          <div class="progress-bar"><div style="width:50%"></div></div>
+          <p>50%</p>
+        </div>
+        <div class="project-card">
+          <h3>GREDDO | Service Center <span class="tag">Planned</span></h3>
+          <div class="progress-bar"><div style="width:0%"></div></div>
+          <p>0%</p>
+        </div>
+      </section>
+
+      <!-- Maintenance -->
+      <section id="maintenance" class="tab-content">
+        <h2>Maintenance</h2>
+        <p>Maintenance can occur daily. Here are the scheduled times:</p>
+        <div id="maintenance-list"></div>
+      </section>
+
+      <!-- Shifts -->
+      <section id="shifts" class="tab-content">
+        <h2>Shifts</h2>
+        <div id="shift-info"></div>
+      </section>
+
+      <!-- Team -->
+      <section id="team" class="tab-content">
+        <h2>Executive Team</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <h3>Founder</h3>
+            <p>Responsible for overall vision and strategy of GREDDO.</p>
+          </div>
+          <div class="team-card">
+            <h3>Chairperson</h3>
+            <p>The Chairperson leads the company, makes key decisions, and oversees all operations at GREDDO.</p>
+          </div>
+          <div class="team-card">
+            <h3>Board of Directors</h3>
+            <p>The Board of Directors helps shape GREDDOs vision, makes strategic decisions, and supports the Chairperson in leading the company.</p>
+          </div>
+          <div class="team-card">
+            <h3>Managing Director</h3>
+            <p>The Managing Director oversees daily operations, ensures company goals are met, and supports strategic decisions.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- News Bar -->
+  <div class="news-bar">
+    <marquee behavior="scroll" direction="left">+++ GREDDO | England is coming soon +++             +++ GREDDO | Germany is here! +++</marquee>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
